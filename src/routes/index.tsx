@@ -15,9 +15,16 @@ export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
       { title: "Dhinesh S — Frontend Developer | Portfolio" },
-      { name: "description", content: "Frontend developer with 4+ years of experience and backend knowledge. Explore Angular applications, PicsFixKit, Become A Skiller and independent projects." },
+      {
+        name: "description",
+        content:
+          "Frontend developer with 4+ years of experience and backend knowledge. Explore Angular applications, PicsFixKit, Become A Skiller and independent projects.",
+      },
       { property: "og:title", content: "Dhinesh S — Frontend Developer" },
-      { property: "og:description", content: "4+ years building responsive Angular applications and browser-based tools." },
+      {
+        property: "og:description",
+        content: "4+ years building responsive Angular applications and browser-based tools.",
+      },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://s-dhinesh-portfolio.netlify.app/" },
       // Absolute URL required: scrapers (WhatsApp, LinkedIn, Slack) do not
@@ -26,7 +33,10 @@ export const Route = createFileRoute("/")({
       { property: "og:image", content: "https://s-dhinesh-portfolio.netlify.app/og-image.png" },
       { property: "og:image:width", content: "1200" },
       { property: "og:image:height", content: "630" },
-      { property: "og:image:alt", content: "Dhinesh S — Frontend Developer, Chennai. Angular, TypeScript, RxJS." },
+      {
+        property: "og:image:alt",
+        content: "Dhinesh S — Frontend Developer, Chennai. Angular, TypeScript, RxJS.",
+      },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:image", content: "https://s-dhinesh-portfolio.netlify.app/og-image.png" },
     ],

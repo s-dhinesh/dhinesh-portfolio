@@ -32,8 +32,7 @@ function NotFoundComponent() {
 
 function ErrorComponent({ error, reset }: ErrorComponentProps) {
   const router = useRouter();
-  useEffect(() => {
-  }, [error]);
+  useEffect(() => {}, [error]);
 
   return (
     <div className="flex min-h-screen items-center justify-center px-4">
@@ -42,12 +41,17 @@ function ErrorComponent({ error, reset }: ErrorComponentProps) {
         <p className="mt-2 text-sm text-muted-foreground">Try refreshing the page.</p>
         <div className="mt-6 flex justify-center gap-2">
           <button
-            onClick={() => { router.invalidate(); reset(); }}
+            onClick={() => {
+              router.invalidate();
+              reset();
+            }}
             className="btn-primary"
           >
             Try again
           </button>
-          <a href="/" className="btn-ghost">Go home</a>
+          <a href="/" className="btn-ghost">
+            Go home
+          </a>
         </div>
       </div>
     </div>
@@ -60,11 +64,23 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { title: "Dhinesh S — Frontend Developer | Portfolio" },
-      { name: "description", content: "Dhinesh S — Frontend Developer with 4+ years building scalable, high-performance SPAs with Angular, TypeScript, RxJS, SignalR, and JWT auth. Based in Chennai, India." },
+      {
+        name: "description",
+        content:
+          "Dhinesh S — Frontend Developer with 4+ years building scalable, high-performance SPAs with Angular, TypeScript, RxJS, SignalR, and JWT auth. Based in Chennai, India.",
+      },
       { name: "author", content: "Dhinesh S" },
-      { name: "keywords", content: "Dhinesh S, Angular Developer, Frontend Engineer, Angular 14, Angular 17, TypeScript, RxJS, SignalR, JWT, Chennai, UI Developer, Portfolio" },
+      {
+        name: "keywords",
+        content:
+          "Dhinesh S, Angular Developer, Frontend Engineer, Angular 14, Angular 17, TypeScript, RxJS, SignalR, JWT, Chennai, UI Developer, Portfolio",
+      },
       { property: "og:title", content: "Dhinesh S — Frontend Developer" },
-      { property: "og:description", content: "Frontend Developer with 4+ years of experience. Portfolio, projects, skills, and contact." },
+      {
+        property: "og:description",
+        content:
+          "Frontend Developer with 4+ years of experience. Portfolio, projects, skills, and contact.",
+      },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: "Dhinesh S — Frontend Developer" },
@@ -87,9 +103,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           name: "Dhinesh S",
           jobTitle: "Frontend Developer",
           url: "/",
-          sameAs: [
-            "https://linkedin.com/in/s-dhinesh",
-          ],
+          sameAs: ["https://linkedin.com/in/s-dhinesh"],
         }),
       },
     ],

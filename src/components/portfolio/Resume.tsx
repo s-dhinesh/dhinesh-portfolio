@@ -5,7 +5,12 @@ import { Icon } from "@/components/Icon";
 
 export function Resume() {
   return (
-    <Section id="resume" eyebrow="Resume" title="My resume" subtitle="Experience, skills, and education at a glance — full PDF on request.">
+    <Section
+      id="resume"
+      eyebrow="Resume"
+      title="My resume"
+      subtitle="Experience, skills, and education at a glance — full PDF on request."
+    >
       <div className="grid gap-6 lg:grid-cols-[1.2fr_1fr]">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -14,15 +19,23 @@ export function Resume() {
           transition={{ duration: 0.5 }}
           className="glass rounded-2xl p-5 sm:p-8 relative overflow-hidden"
         >
-          <div className="absolute top-0 right-0 h-40 w-40 rounded-full blur-3xl opacity-30" style={{ background: "var(--gradient-primary)" }} />
+          <div
+            className="absolute top-0 right-0 h-40 w-40 rounded-full blur-3xl opacity-30"
+            style={{ background: "var(--gradient-primary)" }}
+          />
           <div className="relative">
             <div className="flex items-center gap-4">
-              <div className="grid h-14 w-14 place-items-center rounded-xl text-primary-foreground text-xl" style={{ background: "var(--gradient-primary)" }}>
+              <div
+                className="grid h-14 w-14 place-items-center rounded-xl text-primary-foreground text-xl"
+                style={{ background: "var(--gradient-primary)" }}
+              >
                 <Icon name="file-earmark-person-fill" />
               </div>
               <div>
                 <h3 className="font-display text-xl font-bold">Dhinesh S — Resume</h3>
-                <p className="text-sm text-muted-foreground">Frontend developer with backend knowledge</p>
+                <p className="text-sm text-muted-foreground">
+                  Frontend developer with backend knowledge
+                </p>
               </div>
             </div>
             <div className="mt-6 flex flex-wrap gap-3">
@@ -32,7 +45,13 @@ export function Resume() {
               <a href={PROFILE.linkedin} target="_blank" rel="noreferrer" className="btn-ghost">
                 <Icon name="linkedin" /> LinkedIn
               </a>
-              <a href={PROFILE.github} target="_blank" rel="noreferrer" className="btn-ghost" aria-label="GitHub">
+              <a
+                href={PROFILE.github}
+                target="_blank"
+                rel="noreferrer"
+                className="btn-ghost"
+                aria-label="GitHub"
+              >
                 <Icon name="github" /> GitHub
               </a>
             </div>
@@ -71,9 +90,16 @@ export function Resume() {
             </div>
           ))}
           <div className="mt-6 pt-6 border-t border-border">
-            <h4 className="font-semibold flex items-center gap-2"><Icon name="translate" className="text-primary" /> Languages</h4>
+            <h4 className="font-semibold flex items-center gap-2">
+              <Icon name="translate" className="text-primary" /> Languages
+            </h4>
             <div className="mt-4 grid grid-cols-2 gap-3">
-              {LANGUAGES.map((language) => <div key={language.name} className="rounded-xl bg-secondary/60 p-4"><div className="font-semibold">{language.name}</div><p className="mt-1 text-sm text-muted-foreground">{language.level}</p></div>)}
+              {LANGUAGES.map((language) => (
+                <div key={language.name} className="rounded-xl bg-secondary/60 p-4">
+                  <div className="font-semibold">{language.name}</div>
+                  <p className="mt-1 text-sm text-muted-foreground">{language.level}</p>
+                </div>
+              ))}
             </div>
           </div>
         </motion.div>

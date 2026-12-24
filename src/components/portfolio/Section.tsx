@@ -2,7 +2,11 @@ import { motion } from "framer-motion";
 import type { ReactNode } from "react";
 
 export function Section({
-  id, eyebrow, title, subtitle, children,
+  id,
+  eyebrow,
+  title,
+  subtitle,
+  children,
 }: {
   id: string;
   eyebrow?: string;
@@ -43,7 +47,9 @@ export function Section({
             style={{ background: "var(--gradient-aurora)" }}
           />
           {subtitle && (
-            <p className="mt-4 text-sm leading-relaxed text-muted-foreground max-w-2xl mx-auto sm:text-base">{subtitle}</p>
+            <p className="mt-4 text-sm leading-relaxed text-muted-foreground max-w-2xl mx-auto sm:text-base">
+              {subtitle}
+            </p>
           )}
         </motion.div>
         {children}

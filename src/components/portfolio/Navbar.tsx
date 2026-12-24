@@ -25,7 +25,10 @@ export function Navbar() {
       setScrolled(window.scrollY > 40);
       const y = window.scrollY + 120;
       for (const b of bounds) {
-        if (b.top <= y && b.bottom > y) { setActive(b.id); break; }
+        if (b.top <= y && b.bottom > y) {
+          setActive(b.id);
+          break;
+        }
       }
     };
     const onScroll = () => {
@@ -33,7 +36,10 @@ export function Navbar() {
       ticking = true;
       requestAnimationFrame(read);
     };
-    const onResize = () => { measure(); onScroll(); };
+    const onResize = () => {
+      measure();
+      onScroll();
+    };
 
     measure();
     read();
@@ -51,11 +57,7 @@ export function Navbar() {
   };
 
   return (
-    <header
-      className={`fixed top-0 inset-x-0 z-50 transition-all ${
-        scrolled ? "py-3" : "py-5"
-      }`}
-    >
+    <header className={`fixed top-0 inset-x-0 z-50 transition-all ${scrolled ? "py-3" : "py-5"}`}>
       <div className="mx-auto max-w-6xl px-4">
         <nav
           className={`grid grid-cols-[minmax(0,1fr)_auto] items-center gap-4 rounded-2xl px-4 py-3 transition-all ${
@@ -75,8 +77,12 @@ export function Navbar() {
               className="h-11 w-11 shrink-0 rounded-full border border-border object-cover"
             />
             <span className="flex min-w-0 flex-col gap-0.5">
-              <span className="truncate font-display text-lg font-bold leading-tight sm:text-xl">Dhinesh S</span>
-              <span className="truncate text-[11px] leading-snug text-muted-foreground sm:text-sm">Frontend Developer</span>
+              <span className="truncate font-display text-lg font-bold leading-tight sm:text-xl">
+                Dhinesh S
+              </span>
+              <span className="truncate text-[11px] leading-snug text-muted-foreground sm:text-sm">
+                Frontend Developer
+              </span>
             </span>
           </button>
 

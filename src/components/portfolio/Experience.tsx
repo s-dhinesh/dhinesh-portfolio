@@ -5,7 +5,12 @@ import { Icon } from "@/components/Icon";
 
 export function Experience() {
   return (
-    <Section id="experience" eyebrow="Experience" title="Career journey" subtitle="4+ years developing and maintaining responsive web applications.">
+    <Section
+      id="experience"
+      eyebrow="Experience"
+      title="Career journey"
+      subtitle="4+ years developing and maintaining responsive web applications."
+    >
       <div className="grid gap-10 lg:grid-cols-2">
         {/* Experience cards */}
         <div className="space-y-5">
@@ -39,7 +44,12 @@ export function Experience() {
 
         {/* Timeline */}
         <div className="relative pl-8">
-          <div className="absolute left-3 top-2 bottom-2 w-px" style={{ background: "linear-gradient(to bottom, transparent, var(--primary), transparent)" }} />
+          <div
+            className="absolute left-3 top-2 bottom-2 w-px"
+            style={{
+              background: "linear-gradient(to bottom, transparent, var(--primary), transparent)",
+            }}
+          />
           {TIMELINE.map((t, i) => (
             <motion.div
               key={t.title}
@@ -49,7 +59,10 @@ export function Experience() {
               transition={{ duration: 0.5, delay: i * 0.08 }}
               className="relative mb-6 last:mb-0"
             >
-              <span className="absolute -left-[22px] top-2 h-3 w-3 rounded-full ring-4 ring-background animate-pulse" style={{ background: "var(--gradient-primary)" }} />
+              <span
+                className="absolute -left-[22px] top-2 h-3 w-3 rounded-full ring-4 ring-background animate-pulse"
+                style={{ background: "var(--gradient-primary)" }}
+              />
               <div className="glass rounded-xl p-4 transition duration-300 hover:-translate-y-1 hover:translate-x-1">
                 <div className="text-xs font-mono text-primary">{t.year}</div>
                 <div className="font-semibold mt-0.5">{t.title}</div>

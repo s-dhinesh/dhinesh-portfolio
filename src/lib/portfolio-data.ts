@@ -2,7 +2,8 @@ export const PROFILE = {
   name: "Dhinesh S",
   role: "Frontend Developer",
   years: "4+ Years Experience",
-  tagline: "Frontend developer with backend knowledge, building responsive Angular applications and fast browser tools.",
+  tagline:
+    "Frontend developer with backend knowledge, building responsive Angular applications and fast browser tools.",
   location: "Chennai, India",
   linkedin: "https://linkedin.com/in/s-dhinesh",
   github: "https://github.com/s-dhinesh",
@@ -10,57 +11,115 @@ export const PROFILE = {
   bio: "I am a frontend developer with 4+ years of experience developing and deploying responsive web applications using Angular, TypeScript, JavaScript, HTML5, CSS3 and Bootstrap. I build scalable, maintainable and user-friendly interfaces with reusable components, Reactive Forms, RxJS and REST APIs. Alongside frontend development, I have working knowledge of backend technologies and database services. I work with Agile teams, Git, JIRA and modern web development practices.",
 };
 
-export const TYPING_ROLES = ["Angular Developer", "Frontend Developer", "TypeScript Developer", "Independent Developer"];
-export const MARQUEE_TECH = ["Angular", "TypeScript", "JavaScript", "RxJS", "HTML5", "CSS3", "Bootstrap", "Reactive Forms", "REST APIs", "SignalR", "Canvas API", "Core Web Vitals", "Git"];
+export const TYPING_ROLES = [
+  "Angular Developer",
+  "Frontend Developer",
+  "TypeScript Developer",
+  "Independent Developer",
+];
+export const MARQUEE_TECH = [
+  "Angular",
+  "TypeScript",
+  "JavaScript",
+  "RxJS",
+  "HTML5",
+  "CSS3",
+  "Bootstrap",
+  "Reactive Forms",
+  "REST APIs",
+  "SignalR",
+  "Canvas API",
+  "Core Web Vitals",
+  "Git",
+];
 export const NAV_LINKS = [
-  { id: "home", label: "Home" }, { id: "about", label: "About" },
-  { id: "skills", label: "Skills" }, { id: "experience", label: "Experience" },
-  { id: "projects", label: "Projects" }, { id: "resume", label: "Resume" },
+  { id: "home", label: "Home" },
+  { id: "about", label: "About" },
+  { id: "skills", label: "Skills" },
+  { id: "experience", label: "Experience" },
+  { id: "projects", label: "Projects" },
+  { id: "resume", label: "Resume" },
   { id: "contact", label: "Contact" },
 ];
 
 export const SKILLS = [
   {
-    category: "Frontend Development", icon: "bi-code-slash",
+    category: "Frontend Development",
+    icon: "bi-code-slash",
     description: "Responsive interfaces, reusable components and Angular applications.",
-    items: ["Angular", "TypeScript", "JavaScript (ES6+)", "HTML5", "CSS3", "Bootstrap", "RxJS", "Reactive Forms", "Single Page Applications", "Responsive Design"],
+    items: [
+      "Angular",
+      "TypeScript",
+      "JavaScript (ES6+)",
+      "HTML5",
+      "CSS3",
+      "Bootstrap",
+      "RxJS",
+      "Reactive Forms",
+      "Single Page Applications",
+      "Responsive Design",
+    ],
   },
   {
-    category: "Performance & Browser APIs", icon: "bi-speedometer2",
+    category: "Performance & Browser APIs",
+    icon: "bi-speedometer2",
     description: "Fast interactions and stable layouts, measured on real traffic.",
-    items: ["Core Web Vitals", "LCP · INP · CLS", "Performance Optimization", "Canvas API", "WebP", "Lazy Loading"],
+    items: [
+      "Core Web Vitals",
+      "LCP · INP · CLS",
+      "Performance Optimization",
+      "Canvas API",
+      "WebP",
+      "Lazy Loading",
+    ],
   },
   {
-    category: "Backend & Data Integration", icon: "bi-database",
+    category: "Backend & Data Integration",
+    icon: "bi-database",
     description: "Working backend knowledge that connects the interface to data.",
     items: ["REST API Integration", "SignalR", "Supabase", "PostgreSQL", "JWT Authentication"],
   },
   {
-    category: "Build, Deployment & Tools", icon: "bi-terminal",
+    category: "Build, Deployment & Tools",
+    icon: "bi-terminal",
     description: "From local development to deployment and day-to-day collaboration.",
-    items: ["Git", "GitHub", "Netlify", "Vercel", "Cloudflare Pages", "Visual Studio Code", "JIRA", "Angular CLI", "npm", "Notepad++"],
+    items: [
+      "Git",
+      "GitHub",
+      "Netlify",
+      "Vercel",
+      "Cloudflare Pages",
+      "Visual Studio Code",
+      "JIRA",
+      "Angular CLI",
+      "npm",
+      "Notepad++",
+    ],
   },
   {
-    category: "Engineering Practices", icon: "bi-people",
+    category: "Engineering Practices",
+    icon: "bi-people",
     description: "Maintainable code and collaborative delivery within Agile teams.",
     items: ["Agile Development", "Code Reviews", "AI-assisted Development"],
   },
 ];
 
-export const EXPERIENCE = [{
-  role: "Frontend Developer",
-  company: "Supreme Technologies",
-  period: "Sep 2022 — Present",
-  points: [
-    "Develop and maintain responsive applications using Angular, TypeScript, JavaScript, HTML5 and CSS3, integrating frontend features with backend APIs.",
-    "Build Single Page Applications using Angular modules, components, services, templates, directives and dependency injection.",
-    "Create and validate Reactive Forms, including client-side validation and submission to RESTful services.",
-    "Design reusable UI components and integrate REST APIs to display dynamic content across multiple product screens.",
-    "Translate client requirements into accessible, responsive interfaces for desktop and mobile devices.",
-    "Use Angular CLI for application setup, development and build workflows.",
-    "Deliver features within Agile sprints alongside designers and backend developers; track tasks in JIRA and manage source code with Git.",
-  ],
-}];
+export const EXPERIENCE = [
+  {
+    role: "Frontend Developer",
+    company: "Supreme Technologies",
+    period: "Sep 2022 — Present",
+    points: [
+      "Develop and maintain responsive applications using Angular, TypeScript, JavaScript, HTML5 and CSS3, integrating frontend features with backend APIs.",
+      "Build Single Page Applications using Angular modules, components, services, templates, directives and dependency injection.",
+      "Create and validate Reactive Forms, including client-side validation and submission to RESTful services.",
+      "Design reusable UI components and integrate REST APIs to display dynamic content across multiple product screens.",
+      "Translate client requirements into accessible, responsive interfaces for desktop and mobile devices.",
+      "Use Angular CLI for application setup, development and build workflows.",
+      "Deliver features within Agile sprints alongside designers and backend developers; track tasks in JIRA and manage source code with Git.",
+    ],
+  },
+];
 
 export type Project = {
   title: string;
@@ -102,22 +161,44 @@ export const PROJECTS: Project[] = [
       "Configured continuous deployment from GitHub to Cloudflare Pages and monitor Core Web Vitals on live traffic.",
     ],
     tools: [
-      { name: "Crop", icon: "bi-crop", desc: "Any ratio or exact pixel size, rotate, flip, rounded corners." },
-      { name: "Resize", icon: "bi-arrows-angle-expand", desc: "Exact pixels or percentage, 25 presets and 3 fit modes." },
-      { name: "Compress", icon: "bi-file-earmark-zip", desc: "JPG, PNG, WEBP with a live before/after preview and real saved-size numbers." },
-      { name: "Convert", icon: "bi-arrow-left-right", desc: "PNG / JPG / WEBP / BMP, single file or a whole folder, batch download as a ZIP." },
-      { name: "Extract", icon: "bi-images", desc: "Paste a page's HTML and pull out every image, lazy-loaded and CSS backgrounds included." },
+      {
+        name: "Crop",
+        icon: "bi-crop",
+        desc: "Any ratio or exact pixel size, rotate, flip, rounded corners.",
+      },
+      {
+        name: "Resize",
+        icon: "bi-arrows-angle-expand",
+        desc: "Exact pixels or percentage, 25 presets and 3 fit modes.",
+      },
+      {
+        name: "Compress",
+        icon: "bi-file-earmark-zip",
+        desc: "JPG, PNG, WEBP with a live before/after preview and real saved-size numbers.",
+      },
+      {
+        name: "Convert",
+        icon: "bi-arrow-left-right",
+        desc: "PNG / JPG / WEBP / BMP, single file or a whole folder, batch download as a ZIP.",
+      },
+      {
+        name: "Extract",
+        icon: "bi-images",
+        desc: "Paste a page's HTML and pull out every image, lazy-loaded and CSS backgrounds included.",
+      },
     ],
     results: [
       {
         value: "5.1 s",
         label: "Main-thread freeze removed",
-        detail: "Moved batch image encoding into a Web Worker pool using OffscreenCanvas. INP is now 95% “good”, 0% “poor”.",
+        detail:
+          "Moved batch image encoding into a Web Worker pool using OffscreenCanvas. INP is now 95% “good”, 0% “poor”.",
       },
       {
         value: "8,164 → 1,480 ms",
         label: "Homepage LCP (P75)",
-        detail: "82% improvement at the 75th percentile using WebP, preload and fetchpriority. 89% “good”.",
+        detail:
+          "82% improvement at the 75th percentile using WebP, preload and fetchpriority. 89% “good”.",
       },
       {
         value: "100%",
@@ -130,10 +211,15 @@ export const PROJECTS: Project[] = [
         detail: "Cover, contain and stretch, with an accessible ARIA radiogroup control.",
       },
     ],
-    resultsNote: "All numbers are measured from real users via Cloudflare Web Analytics, not lab tests.",
+    resultsNote:
+      "All numbers are measured from real users via Cloudflare Web Analytics, not lab tests.",
     links: [
       { label: "Live site", href: "https://picsfixkit.com", icon: "bi-box-arrow-up-right" },
-      { label: "Peerlist", href: "https://peerlist.io/picsfixkit/project/picsfixkit", icon: "bi-award" },
+      {
+        label: "Peerlist",
+        href: "https://peerlist.io/picsfixkit/project/picsfixkit",
+        icon: "bi-award",
+      },
     ],
   },
   {
@@ -153,12 +239,30 @@ export const PROJECTS: Project[] = [
       "Create an internal tool to automate course creation and bulk image uploads, reducing repetitive publishing work.",
     ],
     tools: [
-      { name: "Practical learning", icon: "bi-mortarboard", desc: "Expert-led courses, live classes, assignments, assessments and certifications." },
-      { name: "AI-guided support", icon: "bi-stars", desc: "Adaptive learning paths, doubt solving and project-based learning." },
-      { name: "Career preparation", icon: "bi-briefcase", desc: "Interview and resume preparation, with access to job opportunities." },
-      { name: "Teaching tools", icon: "bi-person-video3", desc: "Support for trainers and tuition masters, including class management." },
+      {
+        name: "Practical learning",
+        icon: "bi-mortarboard",
+        desc: "Expert-led courses, live classes, assignments, assessments and certifications.",
+      },
+      {
+        name: "AI-guided support",
+        icon: "bi-stars",
+        desc: "Adaptive learning paths, doubt solving and project-based learning.",
+      },
+      {
+        name: "Career preparation",
+        icon: "bi-briefcase",
+        desc: "Interview and resume preparation, with access to job opportunities.",
+      },
+      {
+        name: "Teaching tools",
+        icon: "bi-person-video3",
+        desc: "Support for trainers and tuition masters, including class management.",
+      },
     ],
-    links: [{ label: "Live site", href: "https://becomeaskiller.com/", icon: "bi-box-arrow-up-right" }],
+    links: [
+      { label: "Live site", href: "https://becomeaskiller.com/", icon: "bi-box-arrow-up-right" },
+    ],
   },
   {
     title: "Kars99",
@@ -169,37 +273,65 @@ export const PROJECTS: Project[] = [
     period: "Nov 2022 — Jun 2023",
   },
   {
-    title: "Supreme Attendance Register", tag: "Personal Project",
-    description: "A daily attendance and leave tracker built with JavaScript and Supabase (PostgreSQL) for data storage and authentication. Automates work-hour calculations, late flags, monthly reports and CSV export. Deployed on Netlify.",
+    title: "Supreme Attendance Register",
+    tag: "Personal Project",
+    description:
+      "A daily attendance and leave tracker built with JavaScript and Supabase (PostgreSQL) for data storage and authentication. Automates work-hour calculations, late flags, monthly reports and CSV export. Deployed on Netlify.",
     tech: ["JavaScript", "Supabase", "PostgreSQL", "Netlify"],
     period: "Personal project",
   },
   {
-    title: "Course Console", tag: "Internal Tool",
-    description: "An internal workflow tool that automates course creation and bulk image uploads through a platform API, with secure session handling and safe retry behavior. Reduces repetitive manual publishing work.",
+    title: "Course Console",
+    tag: "Internal Tool",
+    description:
+      "An internal workflow tool that automates course creation and bulk image uploads through a platform API, with secure session handling and safe retry behavior. Reduces repetitive manual publishing work.",
     tech: ["Platform API", "Session Handling", "Bulk Uploads"],
     period: "Internal workflow tool",
   },
 ];
 
 export const ACHIEVEMENTS = [
-  "Reusable Angular UI components", "Reactive Forms and client-side validation",
-  "REST API and JWT integration", "Responsive desktop and mobile interfaces",
-  "Core Web Vitals optimization", "Agile collaboration and code reviews",
+  "Reusable Angular UI components",
+  "Reactive Forms and client-side validation",
+  "REST API and JWT integration",
+  "Responsive desktop and mobile interfaces",
+  "Core Web Vitals optimization",
+  "Agile collaboration and code reviews",
 ];
 export const TIMELINE = [
-  { year: "Sep 2022", title: "Supreme Technologies", desc: "Frontend Developer building and maintaining responsive Angular applications." },
-  { year: "Nov 2022 — Jun 2023", title: "Kars99 Marketplace", desc: "Contributed to customer, dealer and admin experiences for a used-car marketplace." },
-  { year: "Jun 2023 — Present", title: "Become A Skiller", desc: "Developing dashboards, enrollment, authentication and learning workflows." },
-  { year: "Sep 2026 — Present", title: "PicsFixKit · Independent Developer", desc: "Built and launched a privacy-first, browser-based image toolkit on 14 September 2026." },
+  {
+    year: "Sep 2022",
+    title: "Supreme Technologies",
+    desc: "Frontend Developer building and maintaining responsive Angular applications.",
+  },
+  {
+    year: "Nov 2022 — Jun 2023",
+    title: "Kars99 Marketplace",
+    desc: "Contributed to customer, dealer and admin experiences for a used-car marketplace.",
+  },
+  {
+    year: "Jun 2023 — Present",
+    title: "Become A Skiller",
+    desc: "Developing dashboards, enrollment, authentication and learning workflows.",
+  },
+  {
+    year: "Sep 2026 — Present",
+    title: "PicsFixKit · Independent Developer",
+    desc: "Built and launched a privacy-first, browser-based image toolkit on 14 September 2026.",
+  },
 ];
 export const TESTIMONIALS: { quote: string; name: string; role: string }[] = [];
-export const EDUCATION = [{
-  degree: "B.Sc. in Computer Science",
-  school: "Sri Lakshmi College of Arts and Science, Thiruvalluvar University, Kallakurichi",
-  period: "Jan 2019 — May 2022",
-}];
-export const LANGUAGES = [{ name: "English", level: "Proficient" }, { name: "Tamil", level: "Native" }];
+export const EDUCATION = [
+  {
+    degree: "B.Sc. in Computer Science",
+    school: "Sri Lakshmi College of Arts and Science, Thiruvalluvar University, Kallakurichi",
+    period: "Jan 2019 — May 2022",
+  },
+];
+export const LANGUAGES = [
+  { name: "English", level: "Proficient" },
+  { name: "Tamil", level: "Native" },
+];
 export const STATS = [
   { label: "Years Experience", value: 4, suffix: "+" },
   { label: "Browser-based Image Tools", value: 5, suffix: "" },

@@ -11,37 +11,47 @@ function useTypewriter(words: string[], speed = 90, pause = 1400) {
 
   useEffect(() => {
     const word = words[i % words.length] ?? "";
-    const t = setTimeout(() => {
-      if (!del) {
-        const next = word.slice(0, text.length + 1);
-        setText(next);
-        if (next === word) setTimeout(() => setDel(true), pause);
-      } else {
-        const next = word.slice(0, text.length - 1);
-        setText(next);
-        if (next === "") { setDel(false); setI((v) => v + 1); }
-      }
-    }, del ? speed / 2 : speed);
+    const t = setTimeout(
+      () => {
+        if (!del) {
+          const next = word.slice(0, text.length + 1);
+          setText(next);
+          if (next === word) setTimeout(() => setDel(true), pause);
+        } else {
+          const next = word.slice(0, text.length - 1);
+          setText(next);
+          if (next === "") {
+            setDel(false);
+            setI((v) => v + 1);
+          }
+        }
+      },
+      del ? speed / 2 : speed,
+    );
     return () => clearTimeout(t);
   }, [text, del, i, words, speed, pause]);
 
   return text;
 }
 
-
 export function Hero() {
   const typed = useTypewriter(TYPING_ROLES);
 
-  const go = (id: string) =>
-    document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
+  const go = (id: string) => document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
 
   return (
-    <section id="home" className="relative min-h-screen flex flex-col justify-center pt-32 pb-10 overflow-hidden">
+    <section
+      id="home"
+      className="relative min-h-screen flex flex-col justify-center pt-32 pb-10 overflow-hidden"
+    >
       <div className="grid-floor" />
 
       <div className="relative mx-auto w-full max-w-6xl px-5 sm:px-8 grid gap-12 lg:gap-16 lg:grid-cols-[1.15fr_1fr] items-center">
         <div>
-          <div style={{ "--i": 0 } as React.CSSProperties} className="hero-in inline-flex items-center gap-2 rounded-full glass px-4 py-1.5 text-xs font-medium">
+          <div
+            style={{ "--i": 0 } as React.CSSProperties}
+            className="hero-in inline-flex items-center gap-2 rounded-full glass px-4 py-1.5 text-xs font-medium"
+          >
             <span className="relative flex h-2 w-2">
               <span className="absolute inline-flex h-full w-full rounded-full bg-primary-glow opacity-75 animate-ping" />
               <span className="relative inline-flex h-2 w-2 rounded-full bg-primary-glow" />
@@ -49,20 +59,32 @@ export function Hero() {
             Available for new opportunities
           </div>
 
-          <h1 style={{ "--i": 1 } as React.CSSProperties} className="hero-in mt-6 font-display text-5xl sm:text-6xl lg:text-7xl font-bold leading-[1.02]">
+          <h1
+            style={{ "--i": 1 } as React.CSSProperties}
+            className="hero-in mt-6 font-display text-5xl sm:text-6xl lg:text-7xl font-bold leading-[1.02]"
+          >
             Hi, I'm <br />
             <span className="text-gradient whitespace-nowrap">Dhinesh S</span>
           </h1>
 
-          <div style={{ "--i": 2 } as React.CSSProperties} className="hero-in mt-5 text-xl sm:text-2xl font-medium min-h-[2rem]">
+          <div
+            style={{ "--i": 2 } as React.CSSProperties}
+            className="hero-in mt-5 text-xl sm:text-2xl font-medium min-h-[2rem]"
+          >
             <span className="cursor-blink text-foreground">{typed}</span>
           </div>
 
-          <p style={{ "--i": 3 } as React.CSSProperties} className="hero-in mt-4 text-base sm:text-lg text-muted-foreground max-w-xl">
+          <p
+            style={{ "--i": 3 } as React.CSSProperties}
+            className="hero-in mt-4 text-base sm:text-lg text-muted-foreground max-w-xl"
+          >
             {PROFILE.tagline} {PROFILE.years} · Based in {PROFILE.location}.
           </p>
 
-          <div style={{ "--i": 4 } as React.CSSProperties} className="hero-in mt-8 flex flex-wrap gap-3">
+          <div
+            style={{ "--i": 4 } as React.CSSProperties}
+            className="hero-in mt-8 flex flex-wrap gap-3"
+          >
             <button onClick={() => go("projects")} className="btn-primary hover:-translate-y-0.5">
               <Icon name="rocket-takeoff-fill" /> View Projects
             </button>
@@ -71,7 +93,10 @@ export function Hero() {
             </button>
           </div>
 
-          <div style={{ "--i": 5 } as React.CSSProperties} className="hero-in mt-8 flex items-center gap-3 text-lg">
+          <div
+            style={{ "--i": 5 } as React.CSSProperties}
+            className="hero-in mt-8 flex items-center gap-3 text-lg"
+          >
             {[
               { href: PROFILE.linkedin, icon: "bi-linkedin", label: "LinkedIn" },
               { href: PROFILE.github, icon: "bi-github", label: "GitHub" },
@@ -92,9 +117,16 @@ export function Hero() {
         </div>
 
         <div className="portrait-in relative mx-auto w-64 sm:w-80" style={{ perspective: 1200 }}>
-          <div className="orbit orbit-a"><span className="orbit-dot" /></div>
-          <div className="orbit orbit-b"><span className="orbit-dot" /></div>
-          <div className="absolute inset-0 rounded-[2rem] blur-3xl opacity-60" style={{ background: "var(--gradient-aurora)" }} />
+          <div className="orbit orbit-a">
+            <span className="orbit-dot" />
+          </div>
+          <div className="orbit orbit-b">
+            <span className="orbit-dot" />
+          </div>
+          <div
+            className="absolute inset-0 rounded-[2rem] blur-3xl opacity-60"
+            style={{ background: "var(--gradient-aurora)" }}
+          />
 
           <Tilt reveal={false} max={14} depth={0} innerClassName="p-2.5" glow>
             <div className="relative" style={{ transformStyle: "preserve-3d" }}>
@@ -132,7 +164,10 @@ export function Hero() {
       <div aria-hidden className="marquee-in relative marquee-wrap mt-20">
         <div className="marquee">
           {[...MARQUEE_TECH, ...MARQUEE_TECH].map((t, i) => (
-            <span key={i} className="mx-3 inline-flex items-center gap-2 rounded-full glass px-4 py-2 text-sm font-mono text-muted-foreground">
+            <span
+              key={i}
+              className="mx-3 inline-flex items-center gap-2 rounded-full glass px-4 py-2 text-sm font-mono text-muted-foreground"
+            >
               <span className="h-1.5 w-1.5 rounded-full bg-primary" /> {t}
             </span>
           ))}
