@@ -1,0 +1,14 @@
+# Normalise line endings. Without this, what gets committed depends on each
+# machine's core.autocrlf setting, so a second machine can produce a diff that
+# touches every file without changing a single line of code.
+* text=auto eol=lf
+
+# Never translate binaries.
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.webp binary
+*.ico  binary
+*.pdf  binary
+*.woff  binary
+*.woff2 binary
