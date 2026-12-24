@@ -19,10 +19,10 @@ export const Route = createFileRoute("/")({
       { property: "og:title", content: "Dhinesh S — Frontend Developer" },
       { property: "og:description", content: "4+ years building responsive Angular applications and browser-based tools." },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://dhinesh-s.netlify.app/" },
+      { property: "og:url", content: "https://s-dhinesh-portfolio.netlify.app/" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
-    links: [{ rel: "canonical", href: "https://dhinesh-s.netlify.app/" }],
+    links: [{ rel: "canonical", href: "https://s-dhinesh-portfolio.netlify.app/" }],
   }),
   component: Portfolio,
 });

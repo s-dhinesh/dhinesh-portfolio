@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://dhinesh-s.netlify.app/sitemap.xml
+Sitemap: https://s-dhinesh-portfolio.netlify.app/sitemap.xml
