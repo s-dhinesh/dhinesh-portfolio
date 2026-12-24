@@ -20,7 +20,15 @@ export const Route = createFileRoute("/")({
       { property: "og:description", content: "4+ years building responsive Angular applications and browser-based tools." },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://s-dhinesh-portfolio.netlify.app/" },
+      // Absolute URL required: scrapers (WhatsApp, LinkedIn, Slack) do not
+      // resolve relative paths, and width/height let them reserve the space
+      // before the image finishes downloading.
+      { property: "og:image", content: "https://s-dhinesh-portfolio.netlify.app/og-image.png" },
+      { property: "og:image:width", content: "1200" },
+      { property: "og:image:height", content: "630" },
+      { property: "og:image:alt", content: "Dhinesh S — Frontend Developer, Chennai. Angular, TypeScript, RxJS." },
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:image", content: "https://s-dhinesh-portfolio.netlify.app/og-image.png" },
     ],
     links: [{ rel: "canonical", href: "https://s-dhinesh-portfolio.netlify.app/" }],
   }),
