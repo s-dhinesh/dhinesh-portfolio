@@ -1,6 +1,7 @@
 import { motion } from "framer-motion";
 import { Section } from "./Section";
 import { PROFILE, EDUCATION, LANGUAGES } from "@/lib/portfolio-data";
+import { Icon } from "@/components/Icon";
 
 export function Resume() {
   return (
@@ -17,7 +18,7 @@ export function Resume() {
           <div className="relative">
             <div className="flex items-center gap-4">
               <div className="grid h-14 w-14 place-items-center rounded-xl text-primary-foreground text-xl" style={{ background: "var(--gradient-primary)" }}>
-                <i className="bi bi-file-earmark-person-fill" />
+                <Icon name="file-earmark-person-fill" />
               </div>
               <div>
                 <h3 className="font-display text-xl font-bold">Dhinesh S — Resume</h3>
@@ -26,13 +27,13 @@ export function Resume() {
             </div>
             <div className="mt-6 flex flex-wrap gap-3">
               <a href={`mailto:${PROFILE.email}?subject=Resume%20request`} className="btn-primary">
-                <i className="bi bi-envelope-paper-fill" /> Request my resume
+                <Icon name="envelope-paper-fill" /> Request my resume
               </a>
               <a href={PROFILE.linkedin} target="_blank" rel="noreferrer" className="btn-ghost">
-                <i className="bi bi-linkedin" /> LinkedIn
+                <Icon name="linkedin" /> LinkedIn
               </a>
               <a href={PROFILE.github} target="_blank" rel="noreferrer" className="btn-ghost" aria-label="GitHub">
-                <i className="bi bi-github" aria-hidden="true" /> GitHub
+                <Icon name="github" /> GitHub
               </a>
             </div>
             <div className="mt-8 grid sm:grid-cols-3 gap-4 text-sm">
@@ -60,7 +61,7 @@ export function Resume() {
           className="glass rounded-2xl p-6"
         >
           <h3 className="font-display text-lg font-bold flex items-center gap-2">
-            <i className="bi bi-mortarboard-fill text-primary" /> Education
+            <Icon name="mortarboard-fill" className="text-primary" /> Education
           </h3>
           {EDUCATION.map((e) => (
             <div key={e.degree} className="mt-4">
@@ -70,7 +71,7 @@ export function Resume() {
             </div>
           ))}
           <div className="mt-6 pt-6 border-t border-border">
-            <h4 className="font-semibold flex items-center gap-2"><i className="bi bi-translate text-primary" aria-hidden="true" /> Languages</h4>
+            <h4 className="font-semibold flex items-center gap-2"><Icon name="translate" className="text-primary" /> Languages</h4>
             <div className="mt-4 grid grid-cols-2 gap-3">
               {LANGUAGES.map((language) => <div key={language.name} className="rounded-xl bg-secondary/60 p-4"><div className="font-semibold">{language.name}</div><p className="mt-1 text-sm text-muted-foreground">{language.level}</p></div>)}
             </div>

@@ -3,6 +3,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { NAV_LINKS } from "@/lib/portfolio-data";
 import { ThemeToggle } from "./ThemeToggle";
 import portrait from "@/assets/dhinesh-portrait.webp";
+import { Icon } from "@/components/Icon";
 
 export function Navbar() {
   const [open, setOpen] = useState(false);
@@ -109,7 +110,7 @@ export function Navbar() {
               onClick={() => setOpen((o) => !o)}
               aria-label="Menu"
             >
-              <i className={`bi ${open ? "bi-x-lg" : "bi-list"} text-lg`} />
+              <Icon name={open ? "bi-x-lg" : "bi-list"} className="text-lg" />
             </button>
           </div>
         </nav>

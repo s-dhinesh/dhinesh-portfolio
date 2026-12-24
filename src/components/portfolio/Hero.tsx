@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { PROFILE, TYPING_ROLES, MARQUEE_TECH } from "@/lib/portfolio-data";
 import portrait from "@/assets/dhinesh-portrait.webp";
 import { Tilt } from "./Tilt";
+import { Icon } from "@/components/Icon";
 
 function useTypewriter(words: string[], speed = 90, pause = 1400) {
   const [i, setI] = useState(0);
@@ -63,10 +64,10 @@ export function Hero() {
 
           <div style={{ "--i": 4 } as React.CSSProperties} className="hero-in mt-8 flex flex-wrap gap-3">
             <button onClick={() => go("projects")} className="btn-primary hover:-translate-y-0.5">
-              <i className="bi bi-rocket-takeoff-fill" /> View Projects
+              <Icon name="rocket-takeoff-fill" /> View Projects
             </button>
             <button onClick={() => go("contact")} className="btn-ghost">
-              <i className="bi bi-envelope-fill" /> Contact Me
+              <Icon name="envelope-fill" /> Contact Me
             </button>
           </div>
 
@@ -84,7 +85,7 @@ export function Hero() {
                 aria-label={s.label}
                 className="grid h-11 w-11 place-items-center rounded-xl glass transition hover:-translate-y-1 hover:text-primary"
               >
-                <i className={`bi ${s.icon}`} />
+                <Icon name={s.icon} />
               </a>
             ))}
           </div>
@@ -109,19 +110,19 @@ export function Hero() {
                 className="absolute -left-6 bottom-6 sm:-left-10 glass rounded-xl px-3 py-2 text-xs font-semibold animate-float"
                 style={{ transform: "translateZ(70px)" }}
               >
-                <i className="bi bi-braces text-primary" /> TypeScript
+                <Icon name="braces" className="text-primary" /> TypeScript
               </div>
               <div
                 className="absolute -right-5 top-6 sm:-right-9 glass rounded-xl px-3 py-2 text-xs font-semibold animate-float"
                 style={{ transform: "translateZ(90px)", animationDelay: "1.5s" }}
               >
-                <i className="bi bi-lightning-charge-fill text-highlight" /> Angular
+                <Icon name="lightning-charge-fill" className="text-highlight" /> Angular
               </div>
               <div
                 className="absolute -right-4 -bottom-4 sm:-right-8 glass rounded-xl px-3 py-2 text-xs font-semibold animate-float"
                 style={{ transform: "translateZ(50px)", animationDelay: "3s" }}
               >
-                <i className="bi bi-speedometer2 text-primary-glow" /> Web performance
+                <Icon name="speedometer2" className="text-primary-glow" /> Web performance
               </div>
             </div>
           </Tilt>

@@ -1,6 +1,7 @@
 import { motion } from "framer-motion";
 import { Section } from "./Section";
 import { EXPERIENCE, TIMELINE } from "@/lib/portfolio-data";
+import { Icon } from "@/components/Icon";
 
 export function Experience() {
   return (
@@ -22,12 +23,12 @@ export function Experience() {
                 <span className="text-xs font-mono text-primary">{e.period}</span>
               </div>
               <div className="text-sm text-muted-foreground mt-1">
-                <i className="bi bi-building me-1" /> {e.company}
+                <Icon name="building" className="me-1" /> {e.company}
               </div>
               <ul className="mt-4 space-y-2">
                 {e.points.map((p) => (
                   <li key={p} className="flex gap-2 text-sm text-muted-foreground">
-                    <i className="bi bi-arrow-right-short text-primary shrink-0 mt-0.5" />
+                    <Icon name="arrow-right-short" className="text-primary shrink-0 mt-0.5" />
                     <span>{p}</span>
                   </li>
                 ))}

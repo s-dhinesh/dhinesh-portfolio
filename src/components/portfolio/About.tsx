@@ -2,6 +2,7 @@ import { motion, useInView } from "framer-motion";
 import { useEffect, useRef, useState } from "react";
 import { Section } from "./Section";
 import { PROFILE, STATS, ACHIEVEMENTS } from "@/lib/portfolio-data";
+import { Icon } from "@/components/Icon";
 
 function Counter({ value, suffix }: { value: number; suffix: string }) {
   const ref = useRef<HTMLSpanElement>(null);
@@ -41,7 +42,7 @@ export function About() {
           <ul className="mt-6 grid sm:grid-cols-2 gap-3">
             {ACHIEVEMENTS.map((a) => (
               <li key={a} className="flex items-start gap-2 text-sm">
-                <i className="bi bi-check-circle-fill text-primary mt-0.5" />
+                <Icon name="check-circle-fill" className="text-primary mt-0.5" />
                 <span>{a}</span>
               </li>
             ))}
@@ -58,7 +59,7 @@ export function About() {
             ][i];
             return <motion.article key={s.label} initial={{ opacity: 0 }} whileInView={{ opacity: 1 }} viewport={{ once: true }} className="project-card rounded-2xl border border-border bg-card p-5 sm:p-6">
               <div className="flex items-center justify-between gap-3">
-                <i className={`bi ${details?.icon} rounded-xl bg-primary/10 p-3 text-xl text-primary`} aria-hidden="true" />
+                <Icon name={details?.icon} className="rounded-xl bg-primary/10 p-3 text-xl text-primary" />
                 <div className="font-display text-3xl font-bold text-primary"><Counter value={s.value} suffix={s.suffix} /></div>
               </div>
               <h3 className="mt-4 text-base font-semibold">{details?.title}</h3>

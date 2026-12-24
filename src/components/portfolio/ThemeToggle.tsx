@@ -1,3 +1,5 @@
+import { Icon } from "@/components/Icon";
+
 /**
  * Light is the site's default and ships in the HTML as <html class="light">,
  * so there is nothing to detect and no script to run before paint. This button
@@ -13,8 +15,8 @@ export function ThemeToggle() {
     >
       {/* Both icons are rendered and CSS shows one, so the correct icon is
           already right in the HTML rather than swapping in after hydration. */}
-      <i className="bi bi-moon-stars-fill text-primary theme-icon theme-icon-dark" />
-      <i className="bi bi-sun-fill text-primary theme-icon theme-icon-light" />
+      <Icon name="moon-stars-fill" className="text-primary theme-icon theme-icon-dark" />
+      <Icon name="sun-fill" className="text-primary theme-icon theme-icon-light" />
     </button>
   );
 }

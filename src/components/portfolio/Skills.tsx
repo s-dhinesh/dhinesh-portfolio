@@ -1,6 +1,7 @@
 import { motion } from "framer-motion";
 import { Section } from "./Section";
 import { SKILLS } from "@/lib/portfolio-data";
+import { Icon } from "@/components/Icon";
 
 export function Skills() {
   return (
@@ -17,7 +18,7 @@ export function Skills() {
           >
             <div className="absolute inset-x-0 top-0 h-0.5 bg-primary/60" />
             <div className="flex items-center justify-between gap-4">
-              <div className="grid h-12 w-12 shrink-0 place-items-center rounded-xl border border-primary/20 bg-primary/10 text-xl text-primary"><i className={`bi ${group.icon}`} aria-hidden="true" /></div>
+              <div className="grid h-12 w-12 shrink-0 place-items-center rounded-xl border border-primary/20 bg-primary/10 text-xl text-primary"><Icon name={group.icon} /></div>
               <span className="font-mono text-xs tracking-wider text-muted-foreground">0{index + 1}</span>
             </div>
             <h3 className="mt-5 font-display text-xl font-semibold">{group.category}</h3>

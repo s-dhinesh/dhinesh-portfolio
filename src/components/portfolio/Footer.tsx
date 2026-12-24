@@ -1,4 +1,5 @@
 import { PROFILE } from "@/lib/portfolio-data";
+import { Icon } from "@/components/Icon";
 
 export function Footer() {
   return (
@@ -13,9 +14,9 @@ export function Footer() {
           </p>
         </div>
         <div className="flex gap-3 text-xl">
-          <a href={PROFILE.linkedin} target="_blank" rel="noreferrer" aria-label="LinkedIn" className="hover:text-primary transition"><i className="bi bi-linkedin" /></a>
-          <a href={PROFILE.github} target="_blank" rel="noreferrer" aria-label="GitHub" className="hover:text-primary transition"><i className="bi bi-github" aria-hidden="true" /></a>
-          <a href="https://picsfixkit.com" target="_blank" rel="noreferrer" aria-label="PicsFixKit" className="hover:text-primary transition"><i className="bi bi-globe2" /></a>
+          <a href={PROFILE.linkedin} target="_blank" rel="noreferrer" aria-label="LinkedIn" className="hover:text-primary transition"><Icon name="linkedin" /></a>
+          <a href={PROFILE.github} target="_blank" rel="noreferrer" aria-label="GitHub" className="hover:text-primary transition"><Icon name="github" /></a>
+          <a href="https://picsfixkit.com" target="_blank" rel="noreferrer" aria-label="PicsFixKit" className="hover:text-primary transition"><Icon name="globe2" /></a>
         </div>
       </div>
     </footer>

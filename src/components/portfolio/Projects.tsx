@@ -9,6 +9,7 @@ import compressDark from "@/assets/picsfixkit-preview-3.webp";
 import compressLight from "@/assets/picsfixkit-preview-3-light.webp";
 import convertDark from "@/assets/picsfixkit-preview-4.webp";
 import convertLight from "@/assets/picsfixkit-preview-4-light.webp";
+import { Icon } from "@/components/Icon";
 
 const previews = [
   { title: "Resize", caption: "Dimensions for every destination", dark: resizeDark, light: resizeLight },
@@ -38,7 +39,7 @@ export function Projects() {
     <Section id="projects" eyebrow="Projects" title="Selected work" subtitle="Products I've built and shipped.">
       <div className="mb-8 flex flex-col sm:flex-row gap-3 sm:items-center sm:justify-between">
         <div className="relative w-full sm:max-w-xs">
-          <i className="bi bi-search absolute left-3 top-1/2 -translate-y-1/2 text-muted-foreground" />
+          <Icon name="search" className="absolute left-3 top-1/2 -translate-y-1/2 text-muted-foreground" />
           <input
             value={q}
             onChange={(e) => setQ(e.target.value)}
@@ -99,7 +100,7 @@ export function Projects() {
                           <span className="block text-sm font-semibold leading-snug">Explore project</span>
                           <span className="mt-1 block text-xs leading-snug text-muted-foreground">Details, tools & my contributions</span>
                         </span>
-                        <span className="project-explore-icon" aria-hidden="true"><i className="bi bi-arrow-right" /></span>
+                        <span className="project-explore-icon" aria-hidden="true"><Icon name="arrow-right" /></span>
                       </button>
                     </DialogTrigger>
                   </div>
@@ -133,7 +134,7 @@ export function Projects() {
                     {p.tools.map((t) => (
                       <li key={t.name} className="rounded-xl bg-secondary/70 p-3">
                         <div className="flex items-center gap-2 text-sm font-semibold">
-                          <i className={`bi ${t.icon} text-primary`} /> {t.name}
+                          <Icon name={t.icon} className="text-primary" /> {t.name}
                         </div>
                         <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{t.desc}</p>
                       </li>
@@ -145,7 +146,7 @@ export function Projects() {
                   <div className="mt-6 border-t border-border pt-6">
                     <h4 className="text-sm font-semibold">My contributions</h4>
                     <ul className="mt-4 grid gap-3 ">
-                      {p.contributions.map((contribution) => <li key={contribution} className="flex items-start gap-2 text-sm leading-relaxed text-muted-foreground"><i className="bi bi-check2 text-primary shrink-0" aria-hidden="true" /><span>{contribution}</span></li>)}
+                      {p.contributions.map((contribution) => <li key={contribution} className="flex items-start gap-2 text-sm leading-relaxed text-muted-foreground"><Icon name="check2" className="text-primary shrink-0" /><span>{contribution}</span></li>)}
                     </ul>
                   </div>
                 )}
@@ -166,7 +167,7 @@ export function Projects() {
                     </div>
                     {p.resultsNote && (
                       <p className="mt-3 text-xs text-muted-foreground">
-                        <i className="bi bi-graph-up-arrow text-primary me-1" /> {p.resultsNote}
+                        <Icon name="graph-up-arrow" className="text-primary me-1" /> {p.resultsNote}
                       </p>
                     )}
                   </div>
@@ -180,7 +181,7 @@ export function Projects() {
                   ))}
                 </div>
 
-                      {p.links && <div className="mt-6 flex flex-wrap gap-3 border-t border-border pt-6">{p.links.map((l) => <a key={l.href} href={l.href} target="_blank" rel="noreferrer" className="btn-primary" aria-label={l.label}><i className={`bi ${l.icon}`} aria-hidden="true" />{l.label}</a>)}</div>}
+                      {p.links && <div className="mt-6 flex flex-wrap gap-3 border-t border-border pt-6">{p.links.map((l) => <a key={l.href} href={l.href} target="_blank" rel="noreferrer" className="btn-primary" aria-label={l.label}><Icon name={l.icon} />{l.label}</a>)}</div>}
                     </div>
                   </DialogContent>
                 </Dialog>
@@ -196,7 +197,7 @@ export function Projects() {
                         rel="noreferrer"
                         className={i === 0 ? "btn-primary" : "btn-ghost"}
                       >
-                        <i className={`bi ${l.icon}`} aria-hidden="true" /> {l.label}
+                        <Icon name={l.icon} /> {l.label}
                       </a>
                     ))}
                   </div>

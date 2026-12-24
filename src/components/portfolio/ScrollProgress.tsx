@@ -1,5 +1,6 @@
 import { motion, useScroll, useSpring } from "framer-motion";
 import { useEffect, useState } from "react";
+import { Icon } from "@/components/Icon";
 
 export function ScrollProgress() {
   const { scrollYProgress } = useScroll();
@@ -34,7 +35,7 @@ export function ScrollProgress() {
           className="fixed bottom-6 right-6 z-40 grid h-11 w-11 place-items-center rounded-full text-primary-foreground shadow-lg hover:scale-110 transition"
           style={{ background: "var(--gradient-primary)" }}
         >
-          <i className="bi bi-arrow-up" />
+          <Icon name="arrow-up" />
         </button>
       )}
     </>
