@@ -112,7 +112,11 @@ export function Icon({ name, className }: { name: string; className?: string }) 
       fill="currentColor"
       aria-hidden="true"
       focusable="false"
-      style={{ verticalAlign: "-0.125em", flexShrink: 0 }}
+      // content-box matters: these classNames came from <i> tags, where padding
+      // grew the box around the glyph to form a badge. Under the default
+      // border-box, the same padding eats into an svg sized at 1em and squeezes
+      // the drawing to nothing, leaving a badge with no icon in it.
+      style={{ verticalAlign: "-0.125em", flexShrink: 0, boxSizing: "content-box" }}
       className={className}
       dangerouslySetInnerHTML={{ __html: d }}
     />
